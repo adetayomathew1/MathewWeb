@@ -1,184 +1,145 @@
 {
   "Header": {
-    "title": "We are a Landing Page",
-    "paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed commodo nibh ante facilisis bibendum."
+    "title": "IT Portfolio",
+    "paragraph": "Hands-on lab projects spanning Active Directory, Microsoft 365, Azure Cloud, CCTV, and Networking — built to demonstrate real-world IT skills."
   },
   "About": {
-    "paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "paragraph": "I am an IT professional passionate about building and documenting real-world lab environments. My work spans helpdesk operations, sysadmin tasks, cloud infrastructure, and physical installations including CCTV and structured cabling. I enjoy turning complex IT concepts into documented, reproducible workflows that reflect actual enterprise environments.",
     "Why": [
-      "Lorem ipsum dolor",
-      "Tempor incididunt",
-      "Lorem ipsum dolor",
-      "Incididunt ut labore"
+      "Active Directory & Domain Services",
+      "Microsoft 365 Administration",
+      "Azure Cloud Architecture",
+      "Virtualization with VirtualBox"
     ],
     "Why2": [
-      "Aliquip ex ea commodo",
-      "Lorem ipsum dolor",
-      "Exercitation ullamco",
-      "Lorem ipsum dolor"
+      "CCTV Installation & Configuration",
+      "Data & Voice Cabling (Cat5e/Cat6)",
+      "Network Design & Troubleshooting",
+      "Helpdesk Tools & Ticketing Systems"
     ]
   },
-  "Gallery": [
+  "Projects": [
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/01-large.jpg",
-      "smallImage": "img/portfolio/01-small.jpg"
+      "icon": "fa fa-server",
+      "name": "IT Helpdesk Lab Series",
+      "text": "14-lab series covering Active Directory, domain joining, group policy, remote administration, PDQ deployment, and helpdesk ticketing using VirtualBox with Windows Server 2022 and Windows 10 VMs.",
+      "link": "https://github.com/adetayomathew1/-Installing-VirtualBox-and-Server-2022",
+      "tags": ["Active Directory", "Windows Server 2022", "Helpdesk", "VirtualBox"]
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/02-large.jpg",
-      "smallImage": "img/portfolio/02-small.jpg"
+      "icon": "fa fa-cloud",
+      "name": "Microsoft Office 365 Home Lab",
+      "text": "Hands-on exploration of Office 365 including user account lifecycle, license management, calendar delegation, email forwarding, automatic replies, mailbox permissions, and Exchange administration.",
+      "link": "https://github.com/adetayomathew1",
+      "tags": ["Microsoft 365", "Exchange", "Outlook", "Cloud Admin"]
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/03-large.jpg",
-      "smallImage": "img/portfolio/03-small.jpg"
+      "icon": "fa fa-windows",
+      "name": "Azure Cloud Projects Series",
+      "text": "5-project series building real-world Azure solutions: Cost Visibility Dashboard, Automated Backup System, Website Uptime Monitor, Customer Inquiry Manager (AI-powered), and AI Inventory Tracker.",
+      "link": "https://github.com/adetayomathew1/Azure-cloud-projects",
+      "tags": ["Azure", "Logic Apps", "OpenAI", "Serverless"]
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/04-large.jpg",
-      "smallImage": "img/portfolio/04-small.jpg"
+      "icon": "fa fa-video-camera",
+      "name": "CCTV Installation",
+      "text": "End-to-end CCTV system installation including camera placement planning, power over Ethernet (PoE) setup, DVR/NVR configuration, cable routing, and remote viewing setup.",
+      "link": "#cctv-networking",
+      "tags": ["CCTV", "PoE", "DVR/NVR", "IP Cameras"]
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/05-large.jpg",
-      "smallImage": "img/portfolio/05-small.jpg"
+      "icon": "fa fa-plug",
+      "name": "Data & Voice Cabling",
+      "text": "Structured cabling projects covering Cat5e/Cat6 data runs, RJ45 termination, patch panel installation, voice line configuration, and cable management in both residential and commercial settings.",
+      "link": "#cctv-networking",
+      "tags": ["Cat6", "Patch Panels", "RJ45", "Voice Lines"]
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/06-large.jpg",
-      "smallImage": "img/portfolio/06-small.jpg"
-    },
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/07-large.jpg",
-      "smallImage": "img/portfolio/07-small.jpg"
-    },
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/08-large.jpg",
-      "smallImage": "img/portfolio/08-small.jpg"
-    },
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/09-large.jpg",
-      "smallImage": "img/portfolio/09-small.jpg"
+      "icon": "fa fa-wifi",
+      "name": "Network Design & Setup",
+      "text": "Network infrastructure design and implementation including router/switch configuration, VLAN setup, wireless access point deployment, and troubleshooting connectivity issues.",
+      "link": "#cctv-networking",
+      "tags": ["Networking", "VLANs", "Wi-Fi", "Switches"]
     }
   ],
-  "Services": [
+  "LabSeries": {
+    "helpdesk": [
+      { "title": "Installing VirtualBox and Server 2022", "link": "https://github.com/adetayomathew1/-Installing-VirtualBox-and-Server-2022" },
+      { "title": "Renaming Server 2022 and Installing Active Directory", "link": "https://github.com/Simokid/Renaming-Server-2022-and-Installing-Active-Directory/tree/main" },
+      { "title": "Active Directory Account Creation, CMD Commands", "link": "https://github.com/Simokid/Active-Directory-Account-Creation-CMD-Commands" },
+      { "title": "Windows 10, Join PC to Domain (Helpdesk), RSAT Tool, Server Manager", "link": "https://github.com/adetayomathew1/-Windows-10-Join-PC-to-Domain-Helpdesk-RSAT-Tool-Server-Manager" },
+      { "title": "Join Windows 10 to Domain (Local User), Group Policy, RSOP Reports", "link": "https://github.com/Simokid/Join-Windows-10-to-Domain-Local-User-Group-Policy-RSOP-Reports/tree/main" },
+      { "title": "Common Active Directory Issues, CMD Commands, PC Offline", "link": "https://github.com/Simokid/Common-Active-Directory-Issues-CMD-Commands-PC-Offline" },
+      { "title": "Security Groups, Mapped Drives, Personal Drives", "link": "https://github.com/Simokid/Security-Groups-Mapped-Drives-Personal-Drives" },
+      { "title": "Windows 10 Remote Access: Remote Desktop, Remote Registry", "link": "https://github.com/Simokid/Windows-10-Remote-Access-RemotDesktop-Remote-Registry/blob/main/README.md" },
+      { "title": "RSOP, Group Policy, Task Manager, Disable Logoff", "link": "https://github.com/Simokid/RSOP-Group-Policy-Task-Manager-Disable-Logoff/blob/main/README.md" },
+      { "title": "Installing and Deploying Software with PDQ", "link": "https://github.com/Simokid/Installing-and-Deploying-Software-with-PDQ/tree/main" },
+      { "title": "PDQ Inventory: Hardware and Software Reporting", "link": "https://github.com/Simokid/PDQ-Inventory-Hardware-and-Software-Reporting/tree/main" },
+      { "title": "Printer Setup on Server 2022, NTFS Permissions", "link": "https://github.com/Simokid/Printer-Setup-on-Server-2022-NTFS-Permissions/tree/main" },
+      { "title": "Understanding Tickets Using Spiceworks", "link": "https://github.com/Simokid/Understanding-Tickets-Using-Spiceworks/blob/main/README.md" },
+      { "title": "Delegate Control and Account Lockout Management", "link": "https://github.com/Simokid/Delegate-Control-and-Account-Lockout-Management/blob/main/README.md" }
+    ],
+    "azure": [
+      { "title": "Cost Visibility Dashboard — Cost Management, Logic Apps, Workbooks", "link": "https://github.com/adetayomathew1/Azure-cloud-projects#" },
+      { "title": "Automated Backup System — Blob Storage, Lifecycle Policies, Logic Apps", "link": "https://github.com/adetayomathew1/Azure-cloud-projects#" },
+      { "title": "Website Uptime Monitor — Azure Functions, Table Storage, Logic Apps", "link": "https://github.com/adetayomathew1/Azure-cloud-projects#" },
+      { "title": "Customer Inquiry Manager — App Service, Azure OpenAI, SQL Database", "link": "https://github.com/adetayomathew1/Azure-cloud-projects#" },
+      { "title": "AI Inventory Tracker — App Service, SQL Database, Azure OpenAI", "link": "https://github.com/adetayomathew1/Azure-cloud-projects#" }
+    ]
+  },
+  "CCTVNetworking": {
+    "intro": "Beyond cloud and software labs, I have hands-on experience with physical IT infrastructure — designing, installing, and configuring CCTV systems and structured network cabling (data and voice) in real environments.",
+    "cctv": [
+      { "icon": "fa fa-video-camera", "title": "Camera Planning & Placement", "text": "Site surveys and camera placement to maximize coverage, minimize blind spots, and meet client requirements." },
+      { "icon": "fa fa-plug", "title": "PoE & Power Setup", "text": "Power over Ethernet (PoE) switch configuration and cabling to power IP cameras without separate power supplies." },
+      { "icon": "fa fa-desktop", "title": "DVR/NVR Configuration", "text": "Setting up Digital and Network Video Recorders, configuring recording schedules, motion detection, and remote access." },
+      { "icon": "fa fa-eye", "title": "Remote Viewing Setup", "text": "Configuring remote monitoring via mobile apps and web portals so clients can view live and recorded footage from anywhere." }
+    ],
+    "networking": [
+      { "icon": "fa fa-ethernet", "title": "Data Cabling (Cat5e/Cat6)", "text": "Running, terminating, and testing Cat5e/Cat6 data cables with RJ45 connectors for high-speed network connectivity." },
+      { "icon": "fa fa-phone", "title": "Voice Cabling", "text": "Installing and terminating telephone voice lines, punch-down blocks, and ensuring proper signal continuity." },
+      { "icon": "fa fa-sitemap", "title": "Patch Panel Installation", "text": "Rack-mounted patch panel setups for organized and scalable network cable management in server rooms and comms cabinets." },
+      { "icon": "fa fa-wifi", "title": "Wi-Fi & Switch Deployment", "text": "Configuring routers, managed switches, and wireless access points for reliable wired and wireless network coverage." }
+    ]
+  },
+  "Skills": [
     {
-      "icon": "fa fa-wordpress",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "fa fa-server",
+      "title": "Active Directory",
+      "text": "Domain setup, user/group management, GPO configuration, RSOP, troubleshooting, and delegation of control."
     },
     {
-      "icon": "fa fa-cart-arrow-down",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "fa fa-cloud",
+      "title": "Azure Cloud",
+      "text": "Resource deployment, Logic Apps, Azure Functions, Cost Management, Blob Storage, SQL Database, and Azure OpenAI integration."
     },
     {
-      "icon": "fa fa-cloud-download",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "fa fa-windows",
+      "title": "Microsoft 365",
+      "text": "User lifecycle, license management, Exchange, calendar permissions, email forwarding, and mailbox delegation."
     },
     {
-      "icon": "fa fa-language",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "fa fa-network-wip",
+      "title": "Networking & Cabling",
+      "text": "Cat5e/Cat6 data runs, voice cabling, patch panels, VLAN config, Wi-Fi deployment, and network troubleshooting."
     },
     {
-      "icon": "fa fa-plane",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "fa fa-video-camera",
+      "title": "CCTV Systems",
+      "text": "IP camera installation, PoE setup, DVR/NVR configuration, motion detection, and remote viewing setup."
     },
     {
-      "icon": "fa fa-pie-chart",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
-    }
-  ],
-  "Testimonials": [
-    {
-      "img": "img/testimonials/01.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
-    },
-    {
-      "img": "img/testimonials/02.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
-    },
-    {
-      "img": "img/testimonials/03.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
-    },
-    {
-      "img": "img/testimonials/04.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
-    },
-    {
-      "img": "img/testimonials/05.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
-    },
-    {
-      "img": "img/testimonials/06.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
-    }
-  ],
-  "Team": [
-    {
-      "img": "img/team/01.jpg",
-      "name": "John Doe",
-      "job": "Director"
-    },
-    {
-      "img": "img/team/02.jpg",
-      "name": "Mike Doe",
-      "job": "Senior Designer"
-    },
-    {
-      "img": "img/team/03.jpg",
-      "name": "Jane Doe",
-      "job": "Senior Designer"
-    },
-    {
-      "img": "img/team/04.jpg",
-      "name": "Karen Doe",
-      "job": "Project Manager"
+      "icon": "fa fa-ticket",
+      "title": "Helpdesk & ITSM",
+      "text": "Ticketing with Spiceworks, password resets, remote support via Remote Desktop/Registry, software deployment with PDQ."
     }
   ],
   "Contact": {
-    "address": "4321 California St, San Francisco, CA 12345 ",
-    "phone": "+1 123 456 1234",
-    "email": "info@company.com",
-    "facebook": "fb.com",
-    "twitter": "twitter.com",
-    "youtube": "youtube.com"
-  },
-  "Features": [
-    {
-      "icon": "fa fa-comments-o",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
-    },
-    {
-      "icon": "fa fa-bullhorn",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
-    },
-    {
-      "icon": "fa fa-group",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
-    },
-    {
-      "icon": "fa fa-magic",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
-    }
-  ]
+    "address": "London, United Kingdom",
+    "phone": "",
+    "email": "adetayomathew1@gmail.com",
+    "github": "https://github.com/adetayomathew1",
+    "linkedin": "https://linkedin.com/in/adetayomathew1"
+  }
 }
+

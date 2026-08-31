@@ -14,11 +14,20 @@ export const Header = (props) => {
                 </h1>
                 <p>{props.data ? props.data.paragraph : "Loading"}</p>
                 <a
-                  href="#features"
+                  href="#projects"
                   className="btn btn-custom btn-lg page-scroll"
                 >
-                  Learn More
+                  View Projects
                 </a>{" "}
+                <a
+                  href="/Adetayo_Mathew_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-custom btn-lg"
+                  style={{ marginLeft: "15px", backgroundColor: "rgba(255,255,255,0.2)", border: "2px solid #fff", color: "#fff" }}
+                >
+                  Download Resume
+                </a>
               </div>
             </div>
           </div>
