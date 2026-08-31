@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/MathewWeb/static/css/main.ae42ac5f.css",
+    "main.js": "/MathewWeb/static/js/main.c30dde43.js",
+    "index.html": "/MathewWeb/index.html",
+    "main.ae42ac5f.css.map": "/MathewWeb/static/css/main.ae42ac5f.css.map",
+    "main.c30dde43.js.map": "/MathewWeb/static/js/main.c30dde43.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ae42ac5f.css",
+    "static/js/main.c30dde43.js"
+  ]
+}
